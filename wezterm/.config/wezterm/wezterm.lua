@@ -48,7 +48,7 @@ local config = {
 		DEV_TMUX = "1",
 	},
 
-	window_background_opacity = 0.95,
+	window_background_opacity = 0.97,
 	--kde_window_background_blur = false,
 	--macos_window_background_blur = 10,
 
